@@ -71,15 +71,3 @@ Ví dụ `2,execute,,5,1`: tại giây 2, 3, 4, 5, 6 mỗi lần chạy 1 lệnh
 ## Xử lý lỗi
 Mọi lỗi định dạng CSV báo kèm tên file và số dòng, ví dụ `sample.csv: Line 3: invalid value in column 'priority'.`
 Lỗi trong lúc replay dừng timer, báo kèm số dòng của kịch bản.
-
-## Thành viên và phân công
-| Thành viên | Vai trò |
-|---|---|
-| (điền) | Trưởng nhóm, quản lý tiến độ |
-| (điền) | Thuật toán / Simulator |
-| (điền) | Giao diện Win32 |
-| (điền) | Kiểm thử, tài liệu |
-
-## Liên kết
-- Git repository: (điền)
-- Video demo: (điền)
