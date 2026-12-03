@@ -1,0 +1,4 @@
+﻿pid,name,priority,pc,sp,ax,bx,cx,dx,flags
+1,Process_A,10,0,1000,0,0,0,0,0
+2,Process_B,20,0,2000,0,0,0,0,0
+3,Process_C,30,0,3000,0,0,0,0,0
