@@ -1,0 +1,17 @@
+# time_s,action,target,repeat,every_s
+time_s,action,target,repeat,every_s
+0,load,sample_processes.csv
+0,admit,all
+1,switch,1
+2,execute,,3,1
+5,switch,2
+6,execute,,2,1
+8,request_io
+9,switch,3
+10,execute,,2,1
+12,complete_io,2
+13,switch,2
+14,execute,,1,1
+15,terminate
+16,switch,1
+17,terminate
